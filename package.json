@@ -1,0 +1,44 @@
+{
+  "name": "@nakshi/genui-react",
+  "version": "1.0.0",
+  "private": true,
+  "description": "React bindings for @nakshi/genui: draw a streamed answer and its blocks, item by item",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@nakshi/genui": "^1.0.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "zod": "^3.24.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nakshi-ai/genui-react.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nakshi-ai/genui-react/issues"
+  },
+  "homepage": "https://github.com/nakshi-ai/genui-react#readme"
+}

@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { stillDrawn, type Drawn } from './use-block';
+import { stillDrawn, type Drawn } from '../use-block';
 
 describe('the drawing a block keeps between tokens', () => {
   const last: Drawn<{ type: string; data: unknown }> = {

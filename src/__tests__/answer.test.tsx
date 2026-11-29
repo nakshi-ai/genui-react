@@ -2,8 +2,8 @@ import { describe, expect, test } from 'bun:test';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { z } from 'zod';
 import { createCatalog, defineBlock } from '@nakshi/genui';
-import { Answer, type BlockViewProps } from './answer';
-import { BlockStateProvider, memoryBlockState, useBlockState } from './context';
+import { Answer, type BlockViewProps } from '../answer';
+import { BlockStateProvider, memoryBlockState, useBlockState } from '../context';
 
 const step = z.object({ title: z.string().min(1) });
 const blocks = [
